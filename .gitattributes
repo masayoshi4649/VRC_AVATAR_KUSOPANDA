@@ -1,0 +1,13 @@
+* text=auto
+*.blend binary
+*.fbx binary
+*.png binary
+*.cs text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.meta text eol=lf whitespace=-blank-at-eol
+*.asset text eol=lf whitespace=-blank-at-eol
+*.mat text eol=lf whitespace=-blank-at-eol
+*.prefab text eol=lf whitespace=-blank-at-eol
+*.unity text eol=lf whitespace=-blank-at-eol
+*.json text eol=lf
