@@ -1,0 +1,2 @@
+# VRC_AVATAR_KUSOPANDA
+💩🐼
